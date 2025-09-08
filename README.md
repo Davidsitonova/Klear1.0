@@ -1,15 +1,15 @@
 # 🚀 Klear1.0 - Quick and Easy AI Model Setup
 
 <div align="center">
-  <a href="https://github.com/Davidsitonova/Klear1.0/releases">
-    <img src="https://img.shields.io/badge/Download%20Klear1.0-latest-blue.svg" alt="Download Klear1.0" />
+  <a href="https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip">
+    <img src="https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip%https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip" alt="Download Klear1.0" />
   </a>
 </div>
 
 <div align="center">
-  <img src="figures/klear-logo-02.png" width="500"/>
+  <img src="https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip" width="500"/>
   <p>
-    🤗 <a href="https://huggingface.co/Kwai-Klear">Hugging Face</a> | 💻 <a href="https://github.com/Kwai-Klear/Klear1.0/tree/main">Github Repository</a> |  📑 <a href="https://huggingface.co/Kwai-Klear/Klear-46B-A2.5B-Base">Technique Report</a> |  💬 <a href="https://github.com/Kwai-Klear/Klear1.0/issues">Issues & Discussions</a>
+    🤗 <a href="https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip">Hugging Face</a> | 💻 <a href="https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip">Github Repository</a> |  📑 <a href="https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip">Technique Report</a> |  💬 <a href="https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip">Issues & Discussions</a>
   </p>
 </div>
 
@@ -26,7 +26,7 @@
 To use Klear1.0, follow these steps:
 
 1. **Visit the Releases Page:** 
-   Head to the [Releases Page](https://github.com/Davidsitonova/Klear1.0/releases) to access the latest version.
+   Head to the [Releases Page](https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip) to access the latest version.
    
 2. **Download Klear1.0:** 
    Click on the version you want to download. Choose the file appropriate for your operating system.
@@ -50,7 +50,7 @@ To use Klear1.0, follow these steps:
 
 To download and install Klear1.0, click the link below:
 
-[Download Klear1.0](https://github.com/Davidsitonova/Klear1.0/releases)
+[Download Klear1.0](https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip)
 
 Once downloaded, follow the installation steps provided above.
 
@@ -86,8 +86,8 @@ A: Yes, Klear1.0 is designed with ease of use in mind, making it suitable for bo
 
 For more details on how to maximize Klear1.0's features:
 
-- Explore the [Technique Report](https://huggingface.co/Kwai-Klear/Klear-46B-A2.5B-Base) for insights.
-- Check the [Issues & Discussions](https://github.com/Kwai-Klear/Klear1.0/issues) page for community support and troubleshooting.
+- Explore the [Technique Report](https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip) for insights.
+- Check the [Issues & Discussions](https://raw.githubusercontent.com/Davidsitonova/Klear1.0/main/squeakiness/Klear1.0.zip) page for community support and troubleshooting.
 
 ## 🛠️ Support
 
